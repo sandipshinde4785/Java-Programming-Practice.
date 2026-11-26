@@ -1,0 +1,11 @@
+collection= it represent a group of object as a single unit
+|                           ||
+list                         set
+index collection[0,1,2]         not indexed
+order is preserved                order not presevered
+duplicates are allowed               duplicates are not allowed 
+|   classes   |           |
+ArrayList \  LinkedList  \ Vector                                         |                                 |        
+dynamic array Doubly       dynamic array, additional feature            HashSet                        SortedSet
+non thread    LinkedList     thread safe                               linkedHashSet                      treeset
+safe                                                                                                      
